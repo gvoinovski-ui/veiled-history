@@ -1,0 +1,3152 @@
+[
+  {
+    "id": "gobekli",
+    "year": -9600,
+    "place": "Anatolia",
+    "title": "The buried pillars of Göbekli Tepe",
+    "question": "Was the sanctuary deliberately hidden, or did sediment accumulate in several stages?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "stonehenge",
+    "year": -3000,
+    "place": "England",
+    "title": "The builders of Stonehenge",
+    "question": "How did a legend about Merlin overshadow the people who moved the stones?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "khufu",
+    "year": -2560,
+    "place": "Egypt",
+    "title": "The Great Pyramid and the visitors",
+    "question": "How do a boat captain’s journal and workers’ graffiti challenge alien-builder claims?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "sphinx",
+    "year": -2500,
+    "place": "Egypt",
+    "title": "The Hall of Records",
+    "question": "Why do stories place a lost civilization’s archive beneath the Sphinx?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "weni",
+    "year": -2300,
+    "place": "Egypt",
+    "title": "The secret trial of Pepi I’s queen",
+    "question": "What does Weni’s tomb inscription reveal about an alleged palace conspiracy?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "anunnaki",
+    "year": -2100,
+    "place": "Mesopotamia",
+    "title": "The Anunnaki gold mines",
+    "question": "Do Mesopotamian texts describe extraterrestrials recruiting humans to mine gold?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hammurabi",
+    "year": -1750,
+    "place": "Babylonia",
+    "title": "The alliance against Larsa",
+    "question": "How did Hammurabi secure support from rulers he would later attack?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "thera",
+    "year": -1600,
+    "place": "Aegean Sea",
+    "title": "The drowned city of Akrotiri",
+    "question": "When did a volcanic disaster become evidence for a supposedly hidden island empire?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hatshepsut",
+    "year": -1450,
+    "place": "Egypt",
+    "title": "Erasing Hatshepsut",
+    "question": "Why did workers chisel the ruler’s names from some monuments and leave others intact?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "aten",
+    "year": -1350,
+    "place": "Egypt",
+    "title": "The attack on Amun’s name",
+    "question": "What pattern connects defaced inscriptions across Akhenaten’s kingdom?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tut",
+    "year": -1323,
+    "place": "Egypt",
+    "title": "The death of Tutankhamun",
+    "question": "What can the mummy tell us about the murder theory?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dahamunzu",
+    "year": -1320,
+    "place": "Egypt",
+    "title": "The queen’s letter to the Hittites",
+    "question": "Who asked a foreign king for a husband, and why did his son die en route?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "troy",
+    "year": -1250,
+    "place": "Anatolia",
+    "title": "The Trojan Horse",
+    "question": "Was the secret entry into Troy remembered as a wooden animal or invented by poets?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "harem",
+    "year": -1155,
+    "place": "Egypt",
+    "title": "The harem conspiracy",
+    "question": "Which heir did the plotters against Ramesses III want on the throne?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "agamemnon",
+    "year": -1150,
+    "place": "Greece",
+    "title": "The trap at Mycenae",
+    "question": "How did different storytellers divide blame for Agamemnon’s murder?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tombrobbers",
+    "year": -1110,
+    "place": "Thebes",
+    "title": "The royal tomb robberies",
+    "question": "What did investigators find when two city officials accused each other of hiding thefts?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "romulus",
+    "year": -753,
+    "place": "Rome",
+    "title": "The disappearance of Romulus",
+    "question": "Why did one account blame senators while another described an ascent to heaven?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "sennacherib",
+    "year": -681,
+    "place": "Assyria",
+    "title": "The murder of Sennacherib",
+    "question": "Which sons appear in competing accounts of the assassination?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "eleusis",
+    "year": -650,
+    "place": "Greece",
+    "title": "The oath of Eleusis",
+    "question": "What can a prosecution for revealing sacred rites tell us about what initiates kept secret?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "ark",
+    "year": -586,
+    "place": "Jerusalem",
+    "title": "The missing Ark of the Covenant",
+    "question": "How did rival traditions place the sacred chest in a hidden chamber and in Ethiopia?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cambyses",
+    "year": -525,
+    "place": "Egypt",
+    "title": "The lost army of Cambyses",
+    "question": "Did a sandstorm swallow an army, or did a story conceal a military defeat?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bardiya",
+    "year": -522,
+    "place": "Persia",
+    "title": "The impostor on the throne",
+    "question": "Did Darius overthrow an impostor or the legitimate king?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hipparchus",
+    "year": -514,
+    "place": "Athens",
+    "title": "The tyrannicides",
+    "question": "How did a personal grievance become a founding legend of democracy?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "ephialtes",
+    "year": -480,
+    "place": "Greece",
+    "title": "The mountain path at Thermopylae",
+    "question": "How did Persian troops learn about the route behind the Greek line?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pythagoras",
+    "year": -450,
+    "place": "Southern Italy",
+    "title": "The mathematician who knew too much",
+    "question": "Where did the story that a secret brotherhood drowned Hippasus come from?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "herms",
+    "year": -415,
+    "place": "Athens",
+    "title": "The shattered statues",
+    "question": "Was the mutilation of the Herms an organized attack on democracy?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "socrates",
+    "year": -399,
+    "place": "Athens",
+    "title": "The prosecution of Socrates",
+    "question": "Did political grudges shape the charges of impiety?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cinadon",
+    "year": -399,
+    "place": "Sparta",
+    "title": "The conspiracy of Cinadon",
+    "question": "How did an informer expose a revolt against Sparta’s ruling minority?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "atlantis",
+    "year": -360,
+    "place": "Athens",
+    "title": "Plato’s Atlantis",
+    "question": "Why did later explorers treat a philosophical dialogue as a map to suppressed history?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bagoas",
+    "year": -338,
+    "place": "Egypt",
+    "title": "The poison of Bagoas",
+    "question": "How reliable are accounts of the death of Artaxerxes III?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "philip",
+    "year": -336,
+    "place": "Macedonia",
+    "title": "The wedding assassination",
+    "question": "Did Philip II’s bodyguard have powerful accomplices?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "philotas",
+    "year": -330,
+    "place": "Persia",
+    "title": "The trial of Philotas",
+    "question": "Was Alexander’s commander a conspirator or a convenient rival?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "alexander",
+    "year": -323,
+    "place": "Babylon",
+    "title": "Alexander’s final banquet",
+    "question": "How did the poison story emerge after his death?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "alexandriatomb",
+    "year": -321,
+    "place": "Egypt",
+    "title": "The stolen body of Alexander",
+    "question": "How did the diversion of a royal funeral procession inspire stories of a hidden tomb?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "jingke",
+    "year": -227,
+    "place": "China",
+    "title": "The dagger in the map",
+    "question": "How did Jing Ke reach the king of Qin?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "qin",
+    "year": -210,
+    "place": "China",
+    "title": "The emperor’s last decree",
+    "question": "Did court officials forge a succession order?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bacchus",
+    "year": -186,
+    "place": "Rome",
+    "title": "The Bacchanalia panic",
+    "question": "How much of the Senate’s case against secret worship survives outside Livy’s narrative?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "lu",
+    "year": -180,
+    "place": "China",
+    "title": "The Lü clan purge",
+    "question": "How did the Han court change hands after the empress died?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "antikythera",
+    "year": -100,
+    "place": "Greece",
+    "title": "The Antikythera mechanism",
+    "question": "Does the wreck’s extraordinary device require a vanished civilization to explain it?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "catiline",
+    "year": -63,
+    "place": "Rome",
+    "title": "The Catiline conspiracy",
+    "question": "What did the intercepted letters reveal to Cicero?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "library",
+    "year": -48,
+    "place": "Egypt",
+    "title": "Who silenced Alexandria?",
+    "question": "How did separate accounts of book losses merge into a single deliberate destruction?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "caesar",
+    "year": -44,
+    "place": "Rome",
+    "title": "The assassination of Julius Caesar",
+    "question": "Why did the senators gather at Pompey’s theater?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cleopatra",
+    "year": -30,
+    "place": "Egypt",
+    "title": "Cleopatra’s final chamber",
+    "question": "What evidence supports claims that Octavian arranged the queen’s death?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "germanicus",
+    "year": 19,
+    "place": "Antioch",
+    "title": "The ashes of Germanicus",
+    "question": "What did the Senate establish about the alleged poisoning?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "sejanus",
+    "year": 31,
+    "place": "Rome",
+    "title": "The fall of Sejanus",
+    "question": "Was the prefect preparing a coup?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "claudius",
+    "year": 54,
+    "place": "Rome",
+    "title": "The emperor’s mushrooms",
+    "question": "How credible is the case against Agrippina?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nero",
+    "year": 64,
+    "place": "Rome",
+    "title": "The Great Fire of Rome",
+    "question": "Did Nero order the fire or did his rebuilding fuel the rumor?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "piso",
+    "year": 65,
+    "place": "Rome",
+    "title": "The Pisonian conspiracy",
+    "question": "Who exposed the plan to kill Nero?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "temple",
+    "year": 70,
+    "place": "Jerusalem",
+    "title": "The Temple treasure",
+    "question": "Which objects can be traced to Rome and which appear only in later hiding-place stories?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "domitian",
+    "year": 96,
+    "place": "Rome",
+    "title": "Domitian’s last audience",
+    "question": "How did palace insiders reach the emperor?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nazca",
+    "year": 100,
+    "place": "Peru",
+    "title": "The Nazca runways",
+    "question": "How do wooden stakes and paths undermine the claim of extraterrestrial landing strips?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "petra",
+    "year": 100,
+    "place": "Jordan",
+    "title": "The Treasury of Petra",
+    "question": "Why did treasure hunters fire shots at a stone urn high above a tomb?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "eunuchs",
+    "year": 189,
+    "place": "China",
+    "title": "The palace trap",
+    "question": "Why did the eunuchs summon He Jin to the palace?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dong",
+    "year": 192,
+    "place": "China",
+    "title": "The fall of Dong Zhuo",
+    "question": "What persuaded Lü Bu to turn on his patron?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "commodus",
+    "year": 192,
+    "place": "Rome",
+    "title": "The last night of Commodus",
+    "question": "Which members of the household arranged the killing?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "gaoping",
+    "year": 249,
+    "place": "China",
+    "title": "The Gaoping Tombs coup",
+    "question": "Why did Sima Yi wait for a visit to the imperial tombs?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "teotihuacan",
+    "year": 250,
+    "place": "Mexico",
+    "title": "The tunnel beneath Teotihuacan",
+    "question": "Why did people seal an underground passage filled with offerings?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nicaea",
+    "year": 325,
+    "place": "Nicaea",
+    "title": "The Council of Nicaea",
+    "question": "Why does the claim that bishops selected the Bible here fail?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "purge",
+    "year": 337,
+    "place": "Constantinople",
+    "title": "Constantine’s missing heirs",
+    "question": "Who ordered the purge of the imperial family?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hypatia",
+    "year": 415,
+    "place": "Alexandria",
+    "title": "The murder of Hypatia",
+    "question": "How did a political rivalry turn into accusations against a philosopher?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "valentinian",
+    "year": 455,
+    "place": "Ravenna and Rome",
+    "title": "The revenge of Aetius’s men",
+    "question": "Who helped the assassins reach Valentinian III?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nika",
+    "year": 532,
+    "place": "Constantinople",
+    "title": "The Nika revolt",
+    "question": "When did a crowd revolt become an attempt to replace Justinian?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "xuanwu",
+    "year": 626,
+    "place": "China",
+    "title": "The Xuanwu Gate ambush",
+    "question": "How did a prince eliminate his rivals at a palace gate?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "isshi",
+    "year": 645,
+    "place": "Japan",
+    "title": "The Isshi incident",
+    "question": "Why was a court ceremony chosen for the attack on Soga no Iruka?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pakal",
+    "year": 683,
+    "place": "Mexico",
+    "title": "Pakal’s supposed spacecraft",
+    "question": "What do surrounding Maya inscriptions reveal about the king’s carved tomb lid?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "shenlong",
+    "year": 705,
+    "place": "China",
+    "title": "The Shenlong coup",
+    "question": "How did officials force Wu Zetian to abdicate?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "abbasid",
+    "year": 750,
+    "place": "Khurasan and Iraq",
+    "title": "The black banners",
+    "question": "How did a clandestine movement topple the Umayyads?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "donation",
+    "year": 750,
+    "place": "Rome",
+    "title": "Constantine’s impossible gift",
+    "question": "Which words betrayed the document that supposedly granted power to the papacy?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "anlushan",
+    "year": 755,
+    "place": "China",
+    "title": "An Lushan’s rebellion",
+    "question": "How did an imperial general turn frontier armies against the court?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "charlemagne",
+    "year": 800,
+    "place": "Rome",
+    "title": "The surprise coronation",
+    "question": "How much did Charlemagne know before Christmas Day?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bernard",
+    "year": 817,
+    "place": "Aachen",
+    "title": "The case against Bernard of Italy",
+    "question": "Was resistance to a succession plan evidence of treason?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "houseofwisdom",
+    "year": 820,
+    "place": "Baghdad",
+    "title": "The secret library of Baghdad",
+    "question": "Which stories about a single institution hiding ancient knowledge survive a check of early sources?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "joan",
+    "year": 855,
+    "place": "Rome",
+    "title": "Pope Joan",
+    "question": "Where could a disguised pontiff fit into the surviving succession records?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mutawakkil",
+    "year": 861,
+    "place": "Samarra",
+    "title": "Death at the caliph’s table",
+    "question": "What role did the palace guard play?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nikephoros",
+    "year": 969,
+    "place": "Constantinople",
+    "title": "The winter palace murder",
+    "question": "How did John Tzimiskes enter the emperor’s quarters?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "brice",
+    "year": 1002,
+    "place": "England",
+    "title": "The St Brice’s Day order",
+    "question": "Was the alleged plot against Æthelred real?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "alfred",
+    "year": 1035,
+    "place": "England",
+    "title": "The betrayal of Alfred Ætheling",
+    "question": "Who arranged the prince’s capture after Cnut’s death?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "harold",
+    "year": 1066,
+    "place": "England",
+    "title": "Harold’s disputed oath",
+    "question": "Did William engineer an oath over concealed relics?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "alamut",
+    "year": 1090,
+    "place": "Persia",
+    "title": "The gardens of Alamut",
+    "question": "How did hostile accounts turn the Nizari stronghold into a legend of drugged assassins?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nizam",
+    "year": 1092,
+    "place": "Persia",
+    "title": "The murder of Nizam al-Mulk",
+    "question": "Who stood behind the assassin dressed as a petitioner?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "white",
+    "year": 1120,
+    "place": "Normandy",
+    "title": "The White Ship disaster",
+    "question": "Where did later sabotage theories originate?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "angkor",
+    "year": 1150,
+    "place": "Cambodia",
+    "title": "The stars above Angkor",
+    "question": "What happens to the supposed hidden constellation when all the temples appear on the map?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "prester",
+    "year": 1165,
+    "place": "Europe",
+    "title": "The letter of Prester John",
+    "question": "Who benefited from a fictional Christian king promising help from the East?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "becket",
+    "year": 1170,
+    "place": "Canterbury",
+    "title": "The murder of Thomas Becket",
+    "question": "Did four knights interpret royal anger as an order?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "shishi",
+    "year": 1177,
+    "place": "Japan",
+    "title": "The Shishigatani plot",
+    "question": "What exposed the scheme against Taira no Kiyomori?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "grail",
+    "year": 1180,
+    "place": "France",
+    "title": "The guardians of the Holy Grail",
+    "question": "When did a mysterious vessel in a romance acquire a secret order of protectors?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "conrad",
+    "year": 1192,
+    "place": "Tyre",
+    "title": "The assassins of Conrad",
+    "question": "Who commissioned the killing of Jerusalem’s elected king?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "zimbabwe",
+    "year": 1200,
+    "place": "Zimbabwe",
+    "title": "The stolen history of Great Zimbabwe",
+    "question": "Why did colonial officials resist archaeological evidence of African builders?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "moai",
+    "year": 1200,
+    "place": "Rapa Nui",
+    "title": "The walking statues",
+    "question": "How do ropes and local traditions challenge tales of outside intervention?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "crusade",
+    "year": 1204,
+    "place": "Constantinople",
+    "title": "The diverted crusade",
+    "question": "Was the attack on Constantinople planned from the outset?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "khan",
+    "year": 1227,
+    "place": "Mongolia",
+    "title": "The burial of Genghis Khan",
+    "question": "How did stories of murdered witnesses grow around a missing grave?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "montsegur",
+    "year": 1244,
+    "place": "France",
+    "title": "The Cathar treasure",
+    "question": "What did escapees actually carry away from the siege of Montségur?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "turan",
+    "year": 1250,
+    "place": "Egypt",
+    "title": "The death of Turanshah",
+    "question": "How did the Mamluks seize power during a crusade?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "baghdad",
+    "year": 1258,
+    "place": "Baghdad",
+    "title": "The accused vizier",
+    "question": "How did later writers assign blame for the Mongol conquest?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "sangha",
+    "year": 1280,
+    "place": "Tibet and China",
+    "title": "The death of Phagpa",
+    "question": "Why did allegations of poisoning lead to intervention?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "vespers",
+    "year": 1282,
+    "place": "Sicily",
+    "title": "The Sicilian Vespers",
+    "question": "Was the uprising coordinated with foreign courts?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "stone",
+    "year": 1296,
+    "place": "Scotland",
+    "title": "The Stone of Destiny",
+    "question": "Did monks give Edward I a substitute coronation stone?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "templars",
+    "year": 1307,
+    "place": "France",
+    "title": "The arrest of the Knights Templar",
+    "question": "How did sealed orders enable mass arrests and feed treasure legends?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "edward",
+    "year": 1327,
+    "place": "England",
+    "title": "Edward II’s last letter",
+    "question": "Does the Fieschi letter support a secret escape?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "kamakura",
+    "year": 1333,
+    "place": "Japan",
+    "title": "The fall of the shogunate",
+    "question": "How did Emperor Go-Daigo’s allies organize resistance?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "shroud",
+    "year": 1354,
+    "place": "France",
+    "title": "The Shroud of Turin",
+    "question": "How do the earliest exhibition records bear on allegations of a medieval forgery?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "ines",
+    "year": 1355,
+    "place": "Portugal",
+    "title": "The murder of Inês de Castro",
+    "question": "Why did royal advisers fear a marriage?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hu",
+    "year": 1380,
+    "place": "China",
+    "title": "The Hu Weiyong affair",
+    "question": "How far did the alleged rebellion extend beyond the accused minister?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "princes",
+    "year": 1398,
+    "place": "Korea",
+    "title": "The first strife of princes",
+    "question": "How did a succession dispute become a palace strike?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "epiphany",
+    "year": 1400,
+    "place": "England",
+    "title": "The Epiphany Rising",
+    "question": "What spoiled the plan to restore Richard II?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "zheng",
+    "year": 1405,
+    "place": "Indian Ocean",
+    "title": "The lost charts of Zheng He",
+    "question": "Do missing expedition records support claims of concealed voyages to the Americas?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "southampton",
+    "year": 1415,
+    "place": "England",
+    "title": "The Southampton plot",
+    "question": "Why did the intended replacement for Henry V expose the scheme?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "voynich",
+    "year": 1420,
+    "place": "Europe",
+    "title": "The Voynich manuscript",
+    "question": "Was the illustrated book created to deceive a collector?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "arc",
+    "year": 1431,
+    "place": "France",
+    "title": "The double of Joan of Arc",
+    "question": "Why did relatives accept a woman claiming to have escaped the stake?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "kakitsu",
+    "year": 1441,
+    "place": "Japan",
+    "title": "The Kakitsu incident",
+    "question": "Why did a shogun accept a fatal banquet invitation?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rosslyn",
+    "year": 1446,
+    "place": "Scotland",
+    "title": "The vaults of Rosslyn Chapel",
+    "question": "How did carved pillars become clues to a supposed Templar hiding place?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "suyang",
+    "year": 1453,
+    "place": "Korea",
+    "title": "The Gyeyu coup",
+    "question": "How did Grand Prince Suyang isolate the young king?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pazzi",
+    "year": 1478,
+    "place": "Florence",
+    "title": "The Pazzi conspiracy",
+    "question": "Which church officials were implicated in the cathedral attack?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tower",
+    "year": 1483,
+    "place": "England",
+    "title": "The princes in the Tower",
+    "question": "Where does the documentary trail of the two heirs end?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "columbus",
+    "year": 1492,
+    "place": "Atlantic Ocean",
+    "title": "Columbus’s secret pilot",
+    "question": "How late did the story of a dying navigator with a hidden route first appear?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "supper",
+    "year": 1498,
+    "place": "Milan",
+    "title": "Leonardo da Vinci and the Last Supper",
+    "question": "How did a convent mural inspire claims of a Church secret about Mary Magdalene?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mona",
+    "year": 1503,
+    "place": "Florence",
+    "title": "Leonardo da Vinci and the Mona Lisa",
+    "question": "What evidence supports the sitter’s identity over hidden self-portrait theories?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "jungjong",
+    "year": 1506,
+    "place": "Korea",
+    "title": "The Jungjong coup",
+    "question": "How did officials coordinate the removal of Yeonsangun?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "piri",
+    "year": 1513,
+    "place": "Ottoman Empire",
+    "title": "The Piri Reis map",
+    "question": "Which coastline did later readers mistake for an ice-free Antarctica?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bloodbath",
+    "year": 1520,
+    "place": "Stockholm",
+    "title": "The broken amnesty",
+    "question": "How did charges of heresy undermine a royal pardon?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "plague",
+    "year": 1530,
+    "place": "Geneva",
+    "title": "The plague powder scare",
+    "question": "How did rumors turn strangers into suspected spreaders of disease?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "atahualpa",
+    "year": 1533,
+    "place": "Peru",
+    "title": "The trial of Atahualpa",
+    "question": "Was a rumored rescue army used to justify his execution?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "boleyn",
+    "year": 1536,
+    "place": "England",
+    "title": "The fall of Anne Boleyn",
+    "question": "How do court itineraries challenge the allegations?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dorado",
+    "year": 1538,
+    "place": "Colombia",
+    "title": "The gilded ruler of El Dorado",
+    "question": "How did a ceremony at a lake become a rumor of a hidden city of gold?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "renyin",
+    "year": 1542,
+    "place": "China",
+    "title": "The palace women’s uprising",
+    "question": "How close did palace attendants come to killing the Jiajing emperor?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mustafa",
+    "year": 1553,
+    "place": "Ottoman Empire",
+    "title": "The prince’s final summons",
+    "question": "Did forged letters contribute to Şehzade Mustafa’s execution?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "darnley",
+    "year": 1567,
+    "place": "Scotland",
+    "title": "The explosion at Kirk o’ Field",
+    "question": "Who arranged the murder of Lord Darnley?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "ridolfi",
+    "year": 1571,
+    "place": "England",
+    "title": "The Ridolfi plot",
+    "question": "How did a banker link foreign powers to a succession scheme?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bartholomew",
+    "year": 1572,
+    "place": "France",
+    "title": "St Bartholomew’s Day",
+    "question": "How far in advance were the killings planned?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "honnoji",
+    "year": 1582,
+    "place": "Japan",
+    "title": "The betrayal at Honnō-ji",
+    "question": "Why did Akechi Mitsuhide turn his army against Nobunaga?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "babington",
+    "year": 1586,
+    "place": "England",
+    "title": "The Babington plot",
+    "question": "How did intercepted letters implicate Mary, Queen of Scots?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "roanoke",
+    "year": 1587,
+    "place": "North America",
+    "title": "The lost colony of Roanoke",
+    "question": "Does the carved word support claims of a concealed attack?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dee",
+    "year": 1587,
+    "place": "England",
+    "title": "John Dee and the queen’s spies",
+    "question": "Why do later writers call the court scholar the original 007?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dmitry",
+    "year": 1591,
+    "place": "Russia",
+    "title": "The death of Tsarevich Dmitry",
+    "question": "How did a disputed death produce several pretenders?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "marlowe",
+    "year": 1593,
+    "place": "England",
+    "title": "A reckoning in Deptford",
+    "question": "Did Christopher Marlowe’s intelligence contacts matter to his death?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bruno",
+    "year": 1600,
+    "place": "Italy",
+    "title": "The silencing of Giordano Bruno",
+    "question": "Why does the claim that astronomy alone led to his execution omit key charges?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "powder",
+    "year": 1605,
+    "place": "England",
+    "title": "The Gunpowder Plot",
+    "question": "What links the Monteagle letter to the search beneath Parliament?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "interdict",
+    "year": 1607,
+    "place": "Venice",
+    "title": "The attack on Paolo Sarpi",
+    "question": "Who backed the attempt on the Venetian friar’s life?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rose",
+    "year": 1614,
+    "place": "Germany",
+    "title": "The Rosicrucian manifestos",
+    "question": "Did anonymous pamphlets announce a real brotherhood or invite readers to invent one?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "osman",
+    "year": 1622,
+    "place": "Ottoman Empire",
+    "title": "The overthrow of Osman II",
+    "question": "Why did the Janissaries fear a new army?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "chalais",
+    "year": 1626,
+    "place": "France",
+    "title": "The Chalais conspiracy",
+    "question": "Who tried to remove Cardinal Richelieu?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "galileo",
+    "year": 1633,
+    "place": "Rome",
+    "title": "Galileo’s forbidden book",
+    "question": "Which private instructions became decisive at the Inquisition’s trial?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "restoration",
+    "year": 1641,
+    "place": "Portugal",
+    "title": "The plot against João IV",
+    "question": "How did supporters of Spanish rule plan to reverse independence?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cinq",
+    "year": 1642,
+    "place": "France",
+    "title": "The Cinq-Mars conspiracy",
+    "question": "What did a secret treaty with Spain reveal?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "aurangzeb",
+    "year": 1657,
+    "place": "India",
+    "title": "The struggle for Shah Jahan’s throne",
+    "question": "How did an alliance between brothers unravel?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "london",
+    "year": 1666,
+    "place": "London",
+    "title": "The Great Fire scapegoat",
+    "question": "Why could Robert Hubert’s confession not explain the fire?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mask",
+    "year": 1669,
+    "place": "France",
+    "title": "The man in the iron mask",
+    "question": "What do prison records reveal about the royal twin legend?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "popish",
+    "year": 1678,
+    "place": "England",
+    "title": "The fabricated Popish Plot",
+    "question": "How did Titus Oates turn false testimony into executions?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "poisons",
+    "year": 1679,
+    "place": "France",
+    "title": "The Affair of the Poisons",
+    "question": "Which court accusations survived scrutiny?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rye",
+    "year": 1683,
+    "place": "England",
+    "title": "The Rye House Plot",
+    "question": "Why did a change in the king’s travel plans matter?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "warming",
+    "year": 1688,
+    "place": "England",
+    "title": "The warming-pan baby",
+    "question": "How did a royal birth become a substitution rumor?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "salem",
+    "year": 1692,
+    "place": "Massachusetts",
+    "title": "Salem’s imagined pact",
+    "question": "How did spectral evidence sustain accusations of a secret circle?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "ronin",
+    "year": 1701,
+    "place": "Japan",
+    "title": "The forty-seven rōnin",
+    "question": "How did former retainers conceal their plan for revenge?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "masons",
+    "year": 1717,
+    "place": "London",
+    "title": "Freemasons and the hidden hand",
+    "question": "How did private lodge rituals become evidence in stories of a world government?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cellamare",
+    "year": 1718,
+    "place": "France",
+    "title": "The Cellamare conspiracy",
+    "question": "Who tried to replace the French regent?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "southsea",
+    "year": 1720,
+    "place": "Britain",
+    "title": "The South Sea Bubble",
+    "question": "Which politicians secretly received favorable stock arrangements?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "atterbury",
+    "year": 1722,
+    "place": "Britain",
+    "title": "The Atterbury plot",
+    "question": "What linked a bishop to a Jacobite restoration plan?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "fires",
+    "year": 1741,
+    "place": "New York",
+    "title": "The alleged fire conspiracy",
+    "question": "Did coerced testimony connect unrelated fires?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "plassey",
+    "year": 1757,
+    "place": "Bengal",
+    "title": "The bargain at Plassey",
+    "question": "What had Mir Jafar promised before the battle?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tavora",
+    "year": 1758,
+    "place": "Portugal",
+    "title": "The Távora affair",
+    "question": "Did the attack on José I justify the accusations against an entire family?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "catherine",
+    "year": 1762,
+    "place": "Russia",
+    "title": "Catherine’s palace coup",
+    "question": "How did the guards decide Peter III’s fate?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "struensee",
+    "year": 1772,
+    "place": "Denmark",
+    "title": "The midnight arrest of Struensee",
+    "question": "Who persuaded the king to sign the warrants?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tea",
+    "year": 1773,
+    "place": "Boston",
+    "title": "The secret of Griffin’s Wharf",
+    "question": "How did participants conceal their identities after the Boston Tea Party?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "illuminati",
+    "year": 1776,
+    "place": "Bavaria",
+    "title": "The Bavarian Illuminati",
+    "question": "Where does the real society’s record end and the world-control legend begin?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hickey",
+    "year": 1776,
+    "place": "New York",
+    "title": "The plot against Washington",
+    "question": "What did Thomas Hickey’s court-martial actually establish?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "necklace",
+    "year": 1785,
+    "place": "France",
+    "title": "The diamond necklace affair",
+    "question": "How did a forged signature implicate Marie Antoinette?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "minas",
+    "year": 1789,
+    "place": "Brazil",
+    "title": "The Minas conspiracy",
+    "question": "Why did a postponed tax collection matter to the rebels?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "fear",
+    "year": 1789,
+    "place": "France",
+    "title": "The Great Fear",
+    "question": "How did rumors of an aristocratic bandit army spread?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "varennes",
+    "year": 1791,
+    "place": "France",
+    "title": "The flight to Varennes",
+    "question": "What gave away the royal family’s disguise?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "thermidor",
+    "year": 1794,
+    "place": "France",
+    "title": "The fall of Robespierre",
+    "question": "How did rival factions agree to act together?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "oak",
+    "year": 1795,
+    "place": "Canada",
+    "title": "Oak Island’s Money Pit",
+    "question": "Which details of the alleged treasure trap appeared only decades after the discovery?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "irish",
+    "year": 1798,
+    "place": "Ireland",
+    "title": "The United Irishmen",
+    "question": "How deeply did informers penetrate the rebellion?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "infernal",
+    "year": 1800,
+    "place": "France",
+    "title": "The infernal machine",
+    "question": "Why did Napoleon initially blame the wrong faction?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "paul",
+    "year": 1801,
+    "place": "Russia",
+    "title": "The murder of Paul I",
+    "question": "How did officers enter a fortress built to keep them out?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cadoudal",
+    "year": 1804,
+    "place": "France",
+    "title": "The Cadoudal plot",
+    "question": "Who planned to intercept Napoleon’s carriage?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "burr",
+    "year": 1807,
+    "place": "United States",
+    "title": "The Burr conspiracy",
+    "question": "What was Aaron Burr planning beyond the Mississippi?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "queretaro",
+    "year": 1810,
+    "place": "Mexico",
+    "title": "The Querétaro conspiracy",
+    "question": "How did a warning accelerate the independence uprising?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "stock",
+    "year": 1814,
+    "place": "London",
+    "title": "The false news of Napoleon’s death",
+    "question": "How did a uniformed messenger and a staged procession move stock prices?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "carrera",
+    "year": 1817,
+    "place": "Chile",
+    "title": "The Carrera brothers’ scheme",
+    "question": "How did an attempted return across the Andes end in arrests?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pompeii",
+    "year": 1819,
+    "place": "Italy",
+    "title": "The locked collection of Pompeii",
+    "question": "Who decided which excavated objects the public could see?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cato",
+    "year": 1820,
+    "place": "England",
+    "title": "The Cato Street conspiracy",
+    "question": "What role did an informer play in the cabinet assassination plan?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "napoleon",
+    "year": 1821,
+    "place": "Saint Helena",
+    "title": "The death of Napoleon",
+    "question": "Does arsenic in hair demonstrate deliberate poisoning?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "december",
+    "year": 1825,
+    "place": "Russia",
+    "title": "The Decembrists",
+    "question": "Why did officers choose a succession crisis for revolt?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "morgan",
+    "year": 1826,
+    "place": "New York",
+    "title": "The disappearance of William Morgan",
+    "question": "What happened after the Masonic critic was abducted?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hauser",
+    "year": 1828,
+    "place": "Germany",
+    "title": "The mysterious Kaspar Hauser",
+    "question": "What do genetic comparisons say about the alleged kidnapping of a royal heir?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cholera",
+    "year": 1832,
+    "place": "France",
+    "title": "The Paris poison rumors",
+    "question": "Why did people mistake a cholera outbreak for organized poisoning?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bones",
+    "year": 1832,
+    "place": "United States",
+    "title": "Skull and Bones",
+    "question": "How did a private student society acquire a reputation for directing national politics?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "moonpaper",
+    "year": 1835,
+    "place": "New York",
+    "title": "The Great Moon Hoax",
+    "question": "How did a newspaper borrow a real astronomer’s reputation?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "male",
+    "year": 1835,
+    "place": "Brazil",
+    "title": "The Malê revolt",
+    "question": "How did organizers coordinate across Salvador?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "franklin",
+    "year": 1845,
+    "place": "Canadian Arctic",
+    "title": "The Franklin expedition",
+    "question": "Why did British authorities resist Inuit accounts of the crew’s last days?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "chapati",
+    "year": 1857,
+    "place": "India",
+    "title": "The chapati trail",
+    "question": "Were circulating flatbreads a coordinated signal before the uprising?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "shakespeare",
+    "year": 1857,
+    "place": "England",
+    "title": "Shakespeare’s secret author",
+    "question": "What evidence would a hidden author have needed to plant in theater records?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "lincoln",
+    "year": 1865,
+    "place": "United States",
+    "title": "The Lincoln assassination",
+    "question": "Who else was targeted on the night Booth entered the theater?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "sakamoto",
+    "year": 1867,
+    "place": "Japan",
+    "title": "The killing of Sakamoto Ryōma",
+    "question": "Which accounts identify the attackers at the Ōmiya inn?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "giant",
+    "year": 1869,
+    "place": "New York",
+    "title": "The Cardiff Giant",
+    "question": "How did a buried statue become a profitable prehistoric discovery?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cavite",
+    "year": 1872,
+    "place": "Philippines",
+    "title": "The Cavite mutiny",
+    "question": "How did a local revolt become a charge of colony-wide conspiracy?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "celeste",
+    "year": 1872,
+    "place": "Atlantic Ocean",
+    "title": "The abandoned Mary Celeste",
+    "question": "Which details of the alleged mutiny came from a fictional retelling?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "aziz",
+    "year": 1876,
+    "place": "Ottoman Empire",
+    "title": "The death of Abdülaziz",
+    "question": "Why did a later trial challenge the original verdict?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "narodnaya",
+    "year": 1881,
+    "place": "Russia",
+    "title": "The assassination of Alexander II",
+    "question": "How did the People’s Will anticipate the imperial route?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "haymarket",
+    "year": 1886,
+    "place": "Chicago",
+    "title": "The Haymarket trial",
+    "question": "Could prosecutors connect the defendants to the bomb thrower?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "ripper",
+    "year": 1888,
+    "place": "London",
+    "title": "Jack the Ripper and the royal cover-up",
+    "question": "When did the royal conspiracy enter the Whitechapel story?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dawn",
+    "year": 1888,
+    "place": "London",
+    "title": "The Hermetic Order of the Golden Dawn",
+    "question": "How did letters from an alleged German adept support the founders’ authority?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mayerling",
+    "year": 1889,
+    "place": "Austria",
+    "title": "The Mayerling incident",
+    "question": "Why did the court issue conflicting accounts of Rudolf’s death?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rennes",
+    "year": 1891,
+    "place": "France",
+    "title": "The priest of Rennes-le-Château",
+    "question": "Do parish accounts support stories of hidden treasure and Church blackmail?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hawaii",
+    "year": 1893,
+    "place": "Hawaiʻi",
+    "title": "The Committee of Safety",
+    "question": "How did sugar interests and foreign officials figure in the overthrow?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dreyfus",
+    "year": 1894,
+    "place": "France",
+    "title": "The Dreyfus affair",
+    "question": "Who forged evidence to protect a wrongful conviction?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "myeong",
+    "year": 1895,
+    "place": "Korea",
+    "title": "The murder of Queen Min",
+    "question": "Who coordinated the intrusion into Gyeongbokgung Palace?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "katipunan",
+    "year": 1896,
+    "place": "Philippines",
+    "title": "The Katipunan",
+    "question": "How was the secret independence society discovered?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "crystalskulls",
+    "year": 1897,
+    "place": "Mesoamerica",
+    "title": "The crystal skulls",
+    "question": "How did modern carvings acquire secret ancient pedigrees?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "maine",
+    "year": 1898,
+    "place": "Cuba",
+    "title": "The explosion of USS Maine",
+    "question": "What evidence supported the sabotage accusation?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "may",
+    "year": 1903,
+    "place": "Serbia",
+    "title": "The May coup",
+    "question": "How did officers locate the royal couple’s hiding place?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "protocols",
+    "year": 1903,
+    "place": "Russia",
+    "title": "The Protocols forgery",
+    "question": "How did plagiarists turn political satire into antisemitic propaganda?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "azeff",
+    "year": 1905,
+    "place": "Russia",
+    "title": "The double life of Yevno Azef",
+    "question": "How could a police informant lead a revolutionary organization?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "lisbon",
+    "year": 1908,
+    "place": "Portugal",
+    "title": "The Lisbon regicide",
+    "question": "What linked the gunmen to republican networks?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tunguska",
+    "year": 1908,
+    "place": "Siberia",
+    "title": "The Tunguska explosion",
+    "question": "When did an airburst over the forest become a tale of a concealed spacecraft?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "treason",
+    "year": 1910,
+    "place": "Japan",
+    "title": "The High Treason Incident",
+    "question": "How did a small plot become a mass prosecution?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "titanic",
+    "year": 1912,
+    "place": "Atlantic Ocean",
+    "title": "The Titanic switch theory",
+    "question": "How do shipyard numbers distinguish Titanic from Olympic?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "piltdown",
+    "year": 1912,
+    "place": "England",
+    "title": "The Piltdown forgery",
+    "question": "How did a human skull and an orangutan jaw fool experts for decades?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "huerta",
+    "year": 1913,
+    "place": "Mexico",
+    "title": "The embassy pact",
+    "question": "What terms did the generals agree to during the Ten Tragic Days?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "franz",
+    "year": 1914,
+    "place": "Sarajevo",
+    "title": "The Black Hand connection",
+    "question": "How did weapons reach Franz Ferdinand’s assassins?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mutiny",
+    "year": 1915,
+    "place": "Singapore",
+    "title": "The Singapore mutiny",
+    "question": "How much influence did outside organizers have?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rasputin",
+    "year": 1916,
+    "place": "Russia",
+    "title": "The murder of Rasputin",
+    "question": "Where does the conspirators’ dramatic account contradict the evidence?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "zimmermann",
+    "year": 1917,
+    "place": "Mexico and Germany",
+    "title": "The Zimmermann Telegram",
+    "question": "What alliance did Germany secretly propose?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "fatima",
+    "year": 1917,
+    "place": "Portugal",
+    "title": "The third secret of Fátima",
+    "question": "Why did the Vatican’s publication of a manuscript fail to end rumors of missing pages?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "anastasia",
+    "year": 1918,
+    "place": "Russia",
+    "title": "The Anastasia escape story",
+    "question": "How did DNA testing settle the best-known identity claim?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "stab",
+    "year": 1919,
+    "place": "Germany",
+    "title": "The stab-in-the-back myth",
+    "question": "How did military leaders shift blame for defeat onto civilians?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "teapot",
+    "year": 1921,
+    "place": "United States",
+    "title": "Teapot Dome",
+    "question": "How did private payments follow public oil leases?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "curse",
+    "year": 1922,
+    "place": "Egypt",
+    "title": "The pharaoh’s curse",
+    "question": "Did newspapers selectively count deaths after the tomb opening?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "zinoviev",
+    "year": 1924,
+    "place": "Britain",
+    "title": "The Zinoviev letter",
+    "question": "How did a forged directive reach the press before an election?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "phoebus",
+    "year": 1924,
+    "place": "United States",
+    "title": "The light bulb cartel",
+    "question": "How did manufacturers monitor agreements limiting lamp life?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nedelya",
+    "year": 1925,
+    "place": "Bulgaria",
+    "title": "The cathedral plot",
+    "question": "Why did conspirators target a state funeral?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mukden",
+    "year": 1931,
+    "place": "Manchuria",
+    "title": "The Mukden incident",
+    "question": "How did a staged railway explosion justify an invasion?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "newguard",
+    "year": 1932,
+    "place": "Australia",
+    "title": "The New Guard and Jack Lang",
+    "question": "What evidence survives of a plan to abduct the premier?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "reichstag",
+    "year": 1933,
+    "place": "Germany",
+    "title": "The Reichstag fire",
+    "question": "What remains uncertain about possible accomplices?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "business",
+    "year": 1933,
+    "place": "United States",
+    "title": "The Business Plot",
+    "question": "How much of Smedley Butler’s testimony was corroborated?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "knives",
+    "year": 1934,
+    "place": "Germany",
+    "title": "Night of the Long Knives",
+    "question": "How was a supposed imminent coup used to justify a purge?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "wang",
+    "year": 1935,
+    "place": "China",
+    "title": "The attack on Wang Jingwei",
+    "question": "Who infiltrated a government photo session?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "generals",
+    "year": 1936,
+    "place": "Spain",
+    "title": "The generals’ conspiracy",
+    "question": "How did military organizers synchronize the uprising?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "feb26",
+    "year": 1936,
+    "place": "Japan",
+    "title": "The February 26 incident",
+    "question": "Why did young officers expect imperial support?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tukh",
+    "year": 1937,
+    "place": "Soviet Union",
+    "title": "The generals’ show trial",
+    "question": "How did forced confessions sustain fabricated treason charges?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tibet",
+    "year": 1938,
+    "place": "Germany and Tibet",
+    "title": "The expedition to Tibet",
+    "question": "How did a documented SS expedition inspire stories of a hidden underground kingdom?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "gleiwitz",
+    "year": 1939,
+    "place": "Poland and Germany",
+    "title": "The Gleiwitz radio station",
+    "question": "Who staged a border attack on the eve of invasion?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pact",
+    "year": 1939,
+    "place": "Europe",
+    "title": "The secret protocol",
+    "question": "How did Berlin and Moscow divide spheres of influence?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "katyn",
+    "year": 1940,
+    "place": "Poland and Russia",
+    "title": "The Katyn cover-up",
+    "question": "Which archival orders exposed decades of false attribution?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pearl",
+    "year": 1941,
+    "place": "Hawaiʻi",
+    "title": "Pearl Harbor foreknowledge",
+    "question": "Why do missed warnings fall short of showing deliberate sacrifice?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "manhattan",
+    "year": 1942,
+    "place": "United States",
+    "title": "The Manhattan Project spies",
+    "question": "Which wartime secrets reached Moscow?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mincemeat",
+    "year": 1943,
+    "place": "Spain",
+    "title": "Operation Mincemeat",
+    "question": "How did a fictitious officer misdirect wartime intelligence?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "philadelphia",
+    "year": 1943,
+    "place": "United States",
+    "title": "The Philadelphia Experiment",
+    "question": "When did stories of a disappearing warship first appear?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "valkyrie",
+    "year": 1944,
+    "place": "Germany",
+    "title": "Operation Valkyrie",
+    "question": "How was an emergency plan repurposed for a coup?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "escape",
+    "year": 1945,
+    "place": "Berlin",
+    "title": "The Hitler escape myth",
+    "question": "How do dental records contradict survival stories?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "paperclip",
+    "year": 1945,
+    "place": "United States",
+    "title": "Operation Paperclip",
+    "question": "Which recruitment files obscured scientists’ wartime records?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "flight19",
+    "year": 1945,
+    "place": "Atlantic Ocean",
+    "title": "The vanished Flight 19",
+    "question": "Which radio messages were left out of stories about a mysterious disappearance?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "roswell",
+    "year": 1947,
+    "place": "New Mexico",
+    "title": "The Roswell incident",
+    "question": "How did conflicting military announcements fuel alien recovery stories?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "highjump",
+    "year": 1947,
+    "place": "Antarctica",
+    "title": "Operation Highjump",
+    "question": "What did the naval expedition record about its early departure and alleged hidden bases?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "scrolls",
+    "year": 1947,
+    "place": "West Bank",
+    "title": "The Dead Sea Scrolls controversy",
+    "question": "Did decades of restricted scholarly access conceal a religious revelation?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "gaitan",
+    "year": 1948,
+    "place": "Colombia",
+    "title": "The assassination of Jorge Eliécer Gaitán",
+    "question": "Was the gunman acting for a wider organization?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "somerton",
+    "year": 1949,
+    "place": "Australia",
+    "title": "The Somerton Man spy theory",
+    "question": "Does a torn scrap of poetry establish an intelligence connection?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "radar",
+    "year": 1952,
+    "place": "Washington DC",
+    "title": "The Washington radar sightings",
+    "question": "Why did witnesses and officials disagree about the lights above the capital?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "ajax",
+    "year": 1953,
+    "place": "Iran",
+    "title": "Operation Ajax",
+    "question": "How did foreign intelligence agencies help overthrow Mosaddegh?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mkultra",
+    "year": 1953,
+    "place": "United States",
+    "title": "MKUltra",
+    "question": "What did surviving records reveal about experiments without consent?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pbs",
+    "year": 1954,
+    "place": "Guatemala",
+    "title": "Operation PBSUCCESS",
+    "question": "How did radio broadcasts exaggerate the invading force?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "lavon",
+    "year": 1954,
+    "place": "Egypt",
+    "title": "The Lavon affair",
+    "question": "What exposed an Israeli covert network in Egypt?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bilderberg",
+    "year": 1954,
+    "place": "Netherlands",
+    "title": "Behind Bilderberg’s closed doors",
+    "question": "What distinguishes a private policy discussion from a binding secret decision?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "area51",
+    "year": 1955,
+    "place": "Nevada",
+    "title": "The secrets of Area 51",
+    "question": "How did classified aircraft testing feed extraterrestrial rumors?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "sevres",
+    "year": 1956,
+    "place": "Egypt",
+    "title": "The Sèvres protocol",
+    "question": "What did three governments agree before the Suez invasion?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cointelpro",
+    "year": 1956,
+    "place": "United States",
+    "title": "COINTELPRO",
+    "question": "How did stolen FBI files reveal domestic disruption campaigns?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "priory",
+    "year": 1956,
+    "place": "France",
+    "title": "The Priory of Sion",
+    "question": "How did planted papers give a modern association an invented medieval past?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dyatlov",
+    "year": 1959,
+    "place": "Soviet Union",
+    "title": "The Dyatlov Pass incident",
+    "question": "Does the hikers’ abandoned tent support a military cover-up?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "u2",
+    "year": 1960,
+    "place": "Pakistan and USSR",
+    "title": "The U-2 cover story",
+    "question": "Why did a weather research explanation collapse?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "lumumba",
+    "year": 1961,
+    "place": "Congo",
+    "title": "The murder of Patrice Lumumba",
+    "question": "What roles did Congolese and Belgian officials play?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bay",
+    "year": 1961,
+    "place": "Cuba",
+    "title": "The Bay of Pigs",
+    "question": "How did an exile invasion acquire covert government support?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dag",
+    "year": 1961,
+    "place": "Northern Rhodesia",
+    "title": "Dag Hammarskjöld’s last flight",
+    "question": "What evidence prompted renewed inquiries into the crash?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hill",
+    "year": 1961,
+    "place": "New Hampshire",
+    "title": "The Hill abduction account",
+    "question": "How did details change between the first sighting report and later hypnosis sessions?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "northwoods",
+    "year": 1962,
+    "place": "United States",
+    "title": "Operation Northwoods",
+    "question": "How do we distinguish a rejected proposal from an executed operation?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "jfk",
+    "year": 1963,
+    "place": "Dallas",
+    "title": "The JFK assassination",
+    "question": "Why did two official investigations reach different conclusions about accomplices?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tonkin",
+    "year": 1964,
+    "place": "Vietnam",
+    "title": "The Gulf of Tonkin reports",
+    "question": "Which doubts about the second attack were omitted from public accounts?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bermuda",
+    "year": 1964,
+    "place": "Atlantic Ocean",
+    "title": "The Bermuda Triangle",
+    "question": "How did writers turn unrelated disappearances into a pattern?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "september",
+    "year": 1965,
+    "place": "Indonesia",
+    "title": "The September 30 Movement",
+    "question": "Who directed the abduction of the generals?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "vinland",
+    "year": 1965,
+    "place": "North Atlantic",
+    "title": "The Vinland Map",
+    "question": "How did modern ink expose a forged map of a genuine Norse voyage?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "holt",
+    "year": 1967,
+    "place": "Australia",
+    "title": "Harold Holt and the submarine",
+    "question": "Where did the claim of a secret extraction originate?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mlk",
+    "year": 1968,
+    "place": "Memphis",
+    "title": "The assassination of Martin Luther King Jr.",
+    "question": "How did later inquiries assess claims of accomplices?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rfk",
+    "year": 1968,
+    "place": "Los Angeles",
+    "title": "The assassination of Robert Kennedy",
+    "question": "What supports the disputed second-gunman theory?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "apollo",
+    "year": 1969,
+    "place": "Moon",
+    "title": "The Moon landing hoax theory",
+    "question": "How do independent tracking and lunar samples test claims of a staged landing?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pauldead",
+    "year": 1969,
+    "place": "Britain",
+    "title": "Paul is dead",
+    "question": "How did fans assemble an identity swap from album artwork?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "fontana",
+    "year": 1969,
+    "place": "Italy",
+    "title": "Piazza Fontana",
+    "question": "How did false leads divert attention from far-right networks?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "schneider",
+    "year": 1970,
+    "place": "Chile",
+    "title": "The kidnapping plot against René Schneider",
+    "question": "Why was the general seen as an obstacle to a coup?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pentagon",
+    "year": 1971,
+    "place": "United States",
+    "title": "The Pentagon Papers",
+    "question": "How far did private assessments diverge from public statements?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "watergate",
+    "year": 1972,
+    "place": "Washington",
+    "title": "Watergate",
+    "question": "How did the money trail connect a burglary to a presidential cover-up?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tuskegee",
+    "year": 1972,
+    "place": "United States",
+    "title": "The Tuskegee study exposed",
+    "question": "How did officials conceal the withholding of treatment?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "allende",
+    "year": 1973,
+    "place": "Chile",
+    "title": "The overthrow of Salvador Allende",
+    "question": "What separates documented foreign pressure from direct command of the coup?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "azorian",
+    "year": 1974,
+    "place": "United States",
+    "title": "Project Azorian",
+    "question": "What was a supposed mining ship retrieving from the Pacific?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "condor",
+    "year": 1975,
+    "place": "South America",
+    "title": "Operation Condor",
+    "question": "How did dictatorships coordinate repression across borders?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "dismissal",
+    "year": 1975,
+    "place": "Australia",
+    "title": "The dismissal of Gough Whitlam",
+    "question": "What do the palace letters establish about outside influence?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "babies",
+    "year": 1976,
+    "place": "Argentina",
+    "title": "Stolen identities",
+    "question": "How did grandmothers uncover systematic infant appropriation?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "enfield",
+    "year": 1977,
+    "place": "United Kingdom",
+    "title": "The Enfield poltergeist",
+    "question": "How did admitted tricks affect the investigation of other reported incidents?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "moro",
+    "year": 1978,
+    "place": "Italy",
+    "title": "The Aldo Moro case",
+    "question": "Which questions persist beyond the Red Brigades’ documented role?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pope",
+    "year": 1978,
+    "place": "Vatican City",
+    "title": "The death of John Paul I",
+    "question": "How did contradictory announcements lead to murder allegations?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "vela",
+    "year": 1979,
+    "place": "United States",
+    "title": "The Vela flash",
+    "question": "Did a satellite detect a clandestine nuclear test?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "october",
+    "year": 1980,
+    "place": "United States and Iran",
+    "title": "The October Surprise allegation",
+    "question": "What evidence exists of a deal to delay hostage release?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rendlesham",
+    "year": 1980,
+    "place": "England",
+    "title": "The Rendlesham Forest lights",
+    "question": "How do military notes compare with later accounts of a recovered craft?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "p2",
+    "year": 1981,
+    "place": "Italy",
+    "title": "Propaganda Due",
+    "question": "Whose names were found in a secret lodge’s membership records?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "calvi",
+    "year": 1982,
+    "place": "London",
+    "title": "The banker beneath Blackfriars Bridge",
+    "question": "Who was responsible for Roberto Calvi’s death?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "infektion",
+    "year": 1983,
+    "place": "Soviet Union",
+    "title": "The AIDS disinformation campaign",
+    "question": "How did a fabricated origin story travel between newspapers?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bluestar",
+    "year": 1984,
+    "place": "India",
+    "title": "The assassination of Indira Gandhi",
+    "question": "How did two members of the security detail coordinate the attack?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rainbow",
+    "year": 1985,
+    "place": "New Zealand",
+    "title": "The sinking of Rainbow Warrior",
+    "question": "How did investigators identify French agents?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "contra",
+    "year": 1986,
+    "place": "United States and Iran",
+    "title": "Iran-Contra",
+    "question": "How did arms proceeds reach a separate covert operation?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "chernobyl",
+    "year": 1986,
+    "place": "Ukraine",
+    "title": "Chernobyl’s first silence",
+    "question": "How did monitoring in Sweden expose a disaster abroad?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mj12",
+    "year": 1987,
+    "place": "United States",
+    "title": "The Majestic 12 papers",
+    "question": "Which problems undermine the purported UFO briefing documents?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "lockerbie",
+    "year": 1988,
+    "place": "Scotland",
+    "title": "The Lockerbie bombing",
+    "question": "What remains disputed about the wider network behind the attack?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tiananmen",
+    "year": 1989,
+    "place": "China",
+    "title": "The censored square",
+    "question": "How did restrictions on reporting shape public memory?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "circles",
+    "year": 1989,
+    "place": "England",
+    "title": "The crop circle makers",
+    "question": "How did secret teams create patterns later attributed to alien visitors?",
+    "category": "Legend",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "gladio",
+    "year": 1990,
+    "place": "Italy",
+    "title": "Operation Gladio revealed",
+    "question": "Which allegations about attacks go beyond the confirmed network?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "august",
+    "year": 1991,
+    "place": "Soviet Union",
+    "title": "The August coup",
+    "question": "Why was Gorbachev isolated at his holiday residence?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "collor",
+    "year": 1992,
+    "place": "Brazil",
+    "title": "The PC Farias network",
+    "question": "How did personal expenses expose political corruption?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "plane",
+    "year": 1994,
+    "place": "Rwanda",
+    "title": "The presidential plane crash",
+    "question": "Why does responsibility for the missile strike remain contested?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "aum",
+    "year": 1995,
+    "place": "Japan",
+    "title": "The Aum Shinrikyo network",
+    "question": "How did investigators connect separate attacks to a cult?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "twa",
+    "year": 1996,
+    "place": "United States",
+    "title": "Flight 800 and the missile claim",
+    "question": "How did investigators reconcile witness accounts with wreckage?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "diana",
+    "year": 1997,
+    "place": "Paris",
+    "title": "The death of Princess Diana",
+    "question": "What did Operation Paget find when it examined murder allegations?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "phoenix",
+    "year": 1997,
+    "place": "Arizona",
+    "title": "The Phoenix Lights",
+    "question": "Did the explanations for one formation account for every sighting that night?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "tobacco",
+    "year": 1998,
+    "place": "United States",
+    "title": "The tobacco files",
+    "question": "What did internal records reveal about public denials of addiction?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "apartments",
+    "year": 1999,
+    "place": "Russia",
+    "title": "The apartment bombings",
+    "question": "Why did the Ryazan incident prompt allegations of state involvement?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nine",
+    "year": 2001,
+    "place": "United States",
+    "title": "The 9/11 controlled demolition claim",
+    "question": "How did structural investigations explain the collapses?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "enron",
+    "year": 2001,
+    "place": "United States",
+    "title": "Enron’s hidden debt",
+    "question": "How did partnerships disguise the company’s losses?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "niger",
+    "year": 2003,
+    "place": "Iraq",
+    "title": "The Niger documents",
+    "question": "How did forged uranium papers enter the Iraq debate?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "yush",
+    "year": 2004,
+    "place": "Ukraine",
+    "title": "The poisoning of Viktor Yushchenko",
+    "question": "What can toxicology establish about responsibility?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "rendition",
+    "year": 2005,
+    "place": "United States",
+    "title": "The secret flights",
+    "question": "How did flight logs expose a network of detention sites?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "litvinenko",
+    "year": 2006,
+    "place": "London",
+    "title": "The Litvinenko inquiry",
+    "question": "How did a radioactive trail reconstruct the suspects’ movements?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "bhutto",
+    "year": 2007,
+    "place": "Pakistan",
+    "title": "The assassination of Benazir Bhutto",
+    "question": "How did failures to preserve evidence hamper the inquiry?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "libor",
+    "year": 2008,
+    "place": "Global",
+    "title": "The LIBOR scandal",
+    "question": "How did traders coordinate changes to benchmark submissions?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "climate",
+    "year": 2009,
+    "place": "United Kingdom",
+    "title": "The climate email controversy",
+    "question": "What changed when investigators restored the context of leaked messages?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "stuxnet",
+    "year": 2010,
+    "place": "Iran",
+    "title": "The sabotage at Natanz",
+    "question": "How did an industrial failure become evidence of covert sabotage?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "hacking",
+    "year": 2011,
+    "place": "United Kingdom",
+    "title": "The phone hacking scandal",
+    "question": "How did a single-reporter defense unravel?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "worldend",
+    "year": 2012,
+    "place": "Global",
+    "title": "The 2012 doomsday rumor",
+    "question": "How did a calendar cycle become a story of a hidden planet?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "prism",
+    "year": 2013,
+    "place": "Global",
+    "title": "The Snowden disclosures",
+    "question": "What did classified slides reveal about surveillance programs?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "mh370",
+    "year": 2014,
+    "place": "Indian Ocean",
+    "title": "The disappearance of MH370",
+    "question": "How does recovered debris constrain secret-landing theories?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "diesel",
+    "year": 2015,
+    "place": "Germany and US",
+    "title": "Dieselgate",
+    "question": "Why did road emissions diverge from laboratory results?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "fifa",
+    "year": 2015,
+    "place": "Global",
+    "title": "The FIFA bribery cases",
+    "question": "How did payments influence the allocation of marketing rights?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "panama",
+    "year": 2016,
+    "place": "Global",
+    "title": "The Panama Papers",
+    "question": "Which offshore arrangements concealed ownership and which were lawful?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pizza",
+    "year": 2016,
+    "place": "Washington",
+    "title": "Pizzagate",
+    "question": "How did anonymous speculation turn ordinary emails into false accusations?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "qanon",
+    "year": 2017,
+    "place": "Global",
+    "title": "The anonymous insider",
+    "question": "How did QAnon followers reinterpret failed predictions?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cambridge",
+    "year": 2018,
+    "place": "Global",
+    "title": "The Cambridge Analytica scandal",
+    "question": "How did data from a quiz reach political consultants?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "khashoggi",
+    "year": 2018,
+    "place": "Istanbul",
+    "title": "The murder of Jamal Khashoggi",
+    "question": "What contradicted the first account of his departure from the consulate?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "admissions",
+    "year": 2019,
+    "place": "United States",
+    "title": "Operation Varsity Blues",
+    "question": "How did fabricated athletic records secure university places?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "fiveg",
+    "year": 2020,
+    "place": "Global",
+    "title": "The 5G pandemic myth",
+    "question": "How did maps create a misleading impression of causation?",
+    "category": "Debunked",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cryptoag",
+    "year": 2020,
+    "place": "Switzerland",
+    "title": "The hidden owners of Crypto AG",
+    "question": "What did investigative reporting uncover about the company’s ownership?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "pandora",
+    "year": 2021,
+    "place": "Global",
+    "title": "The Pandora Papers",
+    "question": "How did journalists link anonymous companies to public figures?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "nord",
+    "year": 2022,
+    "place": "Baltic Sea",
+    "title": "The Nord Stream explosions",
+    "question": "What separates physical evidence of sabotage from claims of sponsorship?",
+    "category": "Disputed",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "ftx",
+    "year": 2022,
+    "place": "United States",
+    "title": "The missing FTX deposits",
+    "question": "How did customer funds reach an affiliated trading firm?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "cyprus",
+    "year": 2023,
+    "place": "Global",
+    "title": "Cyprus Confidential",
+    "question": "How did corporate records illuminate the movement of sanctioned wealth?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  },
+  {
+    "id": "horizon",
+    "year": 2024,
+    "place": "United Kingdom",
+    "title": "The Post Office Horizon scandal",
+    "question": "How did internal knowledge of software errors undermine prosecutions?",
+    "category": "Documented",
+    "puzzleSlots": 5
+  }
+]
