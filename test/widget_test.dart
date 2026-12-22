@@ -17,6 +17,8 @@ void main() {
           true);
     }
     await t.pumpWidget(Archive(chapters));
+    await t.tap(find.byIcon(Icons.menu_book_outlined));
+    await t.pumpAndSettle();
     await t.enterText(find.byType(TextField), 'Leonardo');
     await t.pumpAndSettle();
     expect(find.textContaining('2 of '), findsOneWidget);

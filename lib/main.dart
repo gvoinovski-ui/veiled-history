@@ -1,6 +1,8 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+part 'expedition.dart';
 
 const gold = Color(0xffe7bc78);
 const eras = [
@@ -42,6 +44,7 @@ Future<List<Chapter>> load() async {
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  progress = await SharedPreferences.getInstance();
   runApp(Archive(await load()));
 }
 
@@ -56,7 +59,7 @@ class Archive extends StatelessWidget {
           scaffoldBackgroundColor: const Color(0xff151310),
           colorScheme: ColorScheme.fromSeed(
               seedColor: gold, brightness: Brightness.dark)),
-      home: Timeline(cases));
+      home: Expedition(cases));
 }
 
 class Timeline extends StatefulWidget {
@@ -90,6 +93,10 @@ class _TimelineState extends State<Timeline> {
           ],
           onChanged: (s) => setState(() => update(s!)));
   void open(Chapter c, int index) {
+    if (c.id == 'gobekli') {
+      Navigator.pop(context);
+      return;
+    }
     showModalBottomSheet(
         context: context,
         isScrollControlled: true,
@@ -142,6 +149,7 @@ class _TimelineState extends State<Timeline> {
             r.$2.matches(query))
         .toList();
     return Scaffold(
+        appBar: AppBar(title: const Text("Case archive")),
         body: SafeArea(
             child: Center(
                 child: ConstrainedBox(
@@ -219,7 +227,9 @@ class _TimelineState extends State<Timeline> {
                                             fontFamily: 'serif', fontSize: 20)),
                                     subtitle: Text(
                                         '${c.date} · ${c.place}\n${c.category}'),
-                                    trailing: const Icon(Icons.chevron_right),
+                                    trailing: Icon(c.id == "gobekli"
+                                        ? Icons.play_circle_outline
+                                        : Icons.chevron_right),
                                     onTap: () => open(c, n + 1));
                               })
                         ])))));
