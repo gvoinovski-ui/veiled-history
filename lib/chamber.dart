@@ -33,17 +33,8 @@ Widget tablet(String s, {bool lit = false}) => Container(
     child: Text(s, textAlign: TextAlign.center,
         style: const TextStyle(fontFamily: 'Cinzel', fontSize: 18, color: Color(0xff352617))));
 
-Widget entry(TextEditingController input, int length, ValueChanged<String> send) => TextField(
-    controller: input,
-    maxLength: length,
-    autocorrect: false,
-    textCapitalization: TextCapitalization.characters,
-    decoration: const InputDecoration(labelText: 'Type a word and press done'),
-    onSubmitted: (v) {
-      if (v.length != length) return;
-      send(v.toUpperCase());
-      input.clear();
-    });
+Widget entry(TextEditingController input, int length, ValueChanged<String> send) =>
+    LetterPad(length, send);
 
 class Sleuth extends StatefulWidget {
   const Sleuth({super.key});

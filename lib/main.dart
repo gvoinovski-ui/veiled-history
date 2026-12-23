@@ -6,6 +6,7 @@ import 'dart:math' as math;
 part 'expedition.dart';
 part 'trail.dart';
 part 'games.dart';
+part 'juice.dart';
 part 'world.dart';
 part 'chamber.dart';
 
@@ -146,17 +147,28 @@ class Archive extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Veiled History',
       theme: ThemeData.dark().copyWith(
+          pageTransitionsTheme: const PageTransitionsTheme(builders: {
+            TargetPlatform.android: ZoomPageTransitionsBuilder(),
+            TargetPlatform.iOS: ZoomPageTransitionsBuilder(),
+          }),
+          elevatedButtonTheme: const ElevatedButtonThemeData(),
           scaffoldBackgroundColor: const Color(0xff1a120b),
           appBarTheme: const AppBarTheme(
               backgroundColor: Color(0xff1a120b), foregroundColor: gold),
           outlinedButtonTheme: OutlinedButtonThemeData(
               style: OutlinedButton.styleFrom(
                   foregroundColor: gold,
+                  backgroundColor: const Color(0xff3b2a18),
+                  elevation: 6,
+                  shadowColor: Colors.black,
+                  side: const BorderSide(color: gold, width: 2),
                   minimumSize: const Size(48, 48),
                   shape: BeveledRectangleBorder(
                       borderRadius: BorderRadius.circular(8)))),
           filledButtonTheme: FilledButtonThemeData(
               style: FilledButton.styleFrom(
+                  elevation: 8,
+                  shadowColor: gold,
                   shape: BeveledRectangleBorder(
                       borderRadius: BorderRadius.circular(10)),
                   textStyle: const TextStyle(

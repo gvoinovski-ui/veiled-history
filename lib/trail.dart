@@ -253,8 +253,7 @@ extension Camp on _ExpeditionState {
       title(mode.name),
       if (solved) ...[
         const SizedBox(height: 18),
-        const Center(
-            child: CustomPaint(size: Size.square(92), painter: Rose())),
+        const Burst(),
         panel(Text(discovery(c, mode))),
         label('FIELD NOTE ADDED'),
         const SizedBox(height: 18),

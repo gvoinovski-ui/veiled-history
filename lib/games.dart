@@ -71,11 +71,7 @@ class _GameState extends State<Game> {
       [...l]..shuffle(math.Random(c.seed + salt));
 
   Widget button(String text, VoidCallback? tap, {String? id, bool on = false}) =>
-      OutlinedButton(
-          key: id == null ? null : ValueKey(id),
-          style: OutlinedButton.styleFrom(backgroundColor: on ? const Color(0xff604523) : null),
-          onPressed: tap,
-          child: Text(text));
+      pop(GameKey(text, tap, lit: on, key: id == null ? null : ValueKey(id)));
 
   void check(bool right) => setState(() {
         message = right ? '' : 'Not quite. Try again.';
@@ -179,11 +175,11 @@ class _GameState extends State<Game> {
             typed()
           ],
         Mode.riddle => [
-            for (var i = 0; i < answer.length; i++) Text(riddleLine(i)),
+            for (var i = 0; i < answer.length; i++) pop(tablet(riddleLine(i)), i * 4),
             typed()
           ],
         Mode.trio => [
-            for (var i = 0; i < answer.length; i++) tablet(trioLine(i)),
+            for (var i = 0; i < answer.length; i++) pop(tablet(trioLine(i)), i * 4),
             typed()
           ],
         Mode.pairs => pairs(),
