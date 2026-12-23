@@ -2,18 +2,17 @@ part of 'main.dart';
 
 class Trail extends StatefulWidget {
   final List<Chapter> cases;
-  const Trail(this.cases, {super.key});
+  const Trail(this.cases, {this.start = 0, super.key});
+  final int start;
   @override
   State<Trail> createState() => _TrailState();
 }
 
 class _TrailState extends State<Trail> {
-  late int index = math.max(
-      0, widget.cases.indexWhere((c) => c.id == progress?.getString('active')));
+  late int index = widget.start;
   @override
   Widget build(BuildContext context) => Expedition(widget.cases, index, (i) {
-        progress?.setString('active', widget.cases[i].id);
-        setState(() => index = i);
+        setState(() => index = math.min(i, frontier(widget.cases)));
       }, key: ValueKey(index));
 }
 
@@ -126,7 +125,9 @@ extension Camp on _ExpeditionState {
           IconButton(
               tooltip: 'Next case',
               onPressed:
-                  widget.index + 1 < widget.cases.length ? advance : null,
+                  widget.index + 1 < widget.cases.length && completed == c.slots
+                      ? () => widget.switchTo(widget.index + 1)
+                      : null,
               icon: const Icon(Icons.chevron_right))
         ]),
         Container(

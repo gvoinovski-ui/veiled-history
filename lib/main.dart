@@ -6,6 +6,7 @@ import 'dart:math' as math;
 part 'expedition.dart';
 part 'trail.dart';
 part 'games.dart';
+part 'world.dart';
 part 'chamber.dart';
 
 const gold = Color(0xffe0a94a);
@@ -164,7 +165,7 @@ class Archive extends StatelessWidget {
               style: TextButton.styleFrom(foregroundColor: gold)),
           colorScheme: ColorScheme.fromSeed(
               seedColor: gold, brightness: Brightness.dark)),
-      home: Trail(cases));
+      home: WorldMap(cases));
 }
 
 class Timeline extends StatefulWidget {

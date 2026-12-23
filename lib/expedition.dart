@@ -75,7 +75,7 @@ class _ExpeditionState extends State<Expedition> {
   }
 
   void advance() {
-    widget.switchTo(widget.index + 1);
+    Navigator.pop(context); // back to the map, where the explorer walks on
   }
 
   int stage = -1;
@@ -182,10 +182,7 @@ class _ExpeditionState extends State<Expedition> {
           appBar: AppBar(
               backgroundColor: const Color(0xff1a120b),
               leading: stage < 0
-                  ? IconButton(
-                      tooltip: 'Expedition map',
-                      onPressed: routeMap,
-                      icon: const Icon(Icons.explore_outlined, color: gold))
+                  ? const BackButton()
                   : BackButton(onPressed: () => enter(-1)),
               title: label('VEILED HISTORY'),
               actions: [
