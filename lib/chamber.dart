@@ -120,15 +120,17 @@ class _LadderState extends State<Ladder> {
 }
 
 class Hunt extends StatefulWidget {
-  const Hunt({super.key});
+  const Hunt({this.words = const ['TEMPLE', 'RELIC', 'TORCH', 'CRYPT', 'IDOL', 'MAP'], this.onDone, super.key});
+  final List<String> words;
+  final VoidCallback? onDone;
   @override
   State<Hunt> createState() => _HuntState();
 }
 
 class _HuntState extends State<Hunt> {
-  static const words = ['TEMPLE', 'RELIC', 'TORCH', 'CRYPT', 'IDOL', 'MAP'];
-  static const n = 8;
-  final grid = List.filled(n * n, '');
+  List<String> get words => widget.words;
+  late final n = words.fold(8, (m, w) => math.max(m, w.length));
+  late final grid = List.filled(n * n, '');
   final found = <String>{};
   final lit = <int>{};
   int? start;
@@ -168,11 +170,15 @@ class _HuntState extends State<Hunt> {
         final length = math.max(dx.abs(), dy.abs());
         final cells = [for (var i = 0; i <= length; i++) a + i * (dy.sign * n + dx.sign)];
         final text = cells.map((i) => grid[i]).join();
+        final before = found.length;
         for (final w in words) {
           if (text == w || text.split('').reversed.join() == w) {
             found.add(w);
             lit.addAll(cells);
           }
+        }
+        if (found.length == words.toSet().length && found.length > before) {
+          widget.onDone?.call();
         }
       });
 
@@ -195,6 +201,6 @@ class _HuntState extends State<Hunt> {
                 fontSize: 18,
                 decoration: found.contains(w) ? TextDecoration.lineThrough : null))
         ]),
-        if (found.length == words.length) const Text('Inscription recovered!')
+        if (found.length == words.toSet().length) const Text('Inscription recovered!')
       ]);
 }

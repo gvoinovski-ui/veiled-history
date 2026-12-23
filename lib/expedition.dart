@@ -59,7 +59,7 @@ class Expedition extends StatefulWidget {
 
 class _ExpeditionState extends State<Expedition> {
   Chapter get c => widget.cases[widget.index];
-  bool get first => c.id == 'gobekli';
+  bool get first => false;
   late int completed = c.saved;
 
   Future<void> archive() async {

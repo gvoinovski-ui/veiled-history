@@ -113,9 +113,10 @@ class Chapter {
         category = m['category'],
         year = m['year'],
         slots = m['puzzleSlots'],
-        note = m['note'] ?? '',
-        focus = m['focus'] ?? '',
-        words = List<String>.from(m['words'] ?? []);
+        note = m['note'] ??
+            'People raised carved limestone pillars at this hilltop sanctuary thousands of years before writing.',
+        focus = m['focus'] ?? 'pillars',
+        words = List<String>.from(m['words'] ?? ['vulture', 'limestone', 'scorpion', 'enclosure']);
   String get date => year < 0 ? 'c. ${-year} BCE' : '$year CE';
   String get era => eras[
       1 + [500, 1500, 1800, 1900, 1946, 2000].where((v) => year >= v).length];
