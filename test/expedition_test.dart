@@ -12,7 +12,7 @@ void main() {
     addTearDown(t.view.resetDevicePixelRatio);
     SharedPreferences.setMockInitialValues({});
     progress = await SharedPreferences.getInstance();
-    const app = Archive([]);
+    final app = Archive((await t.runAsync(load))!);
     await t.pumpWidget(app);
     Future<void> tap(Finder f) async {
       await t.ensureVisible(f);

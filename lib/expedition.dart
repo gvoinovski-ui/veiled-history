@@ -1,7 +1,7 @@
 part of 'main.dart';
 
 SharedPreferences? progress;
-const _saveKey = 'gobekli.completed';
+
 const _stone = 'assets/stone.jpg', _site = 'assets/site.jpg';
 const _names = [
   'The broken relief',
@@ -50,13 +50,34 @@ const _credits =
 
 class Expedition extends StatefulWidget {
   final List<Chapter> cases;
-  const Expedition(this.cases, {super.key});
+  final int index;
+  final ValueChanged<int> switchTo;
+  const Expedition(this.cases, this.index, this.switchTo, {super.key});
   @override
   State<Expedition> createState() => _ExpeditionState();
 }
 
 class _ExpeditionState extends State<Expedition> {
-  late int completed = (progress?.getInt(_saveKey) ?? 0).clamp(0, 4);
+  Chapter get c => widget.cases[widget.index];
+  bool get first => c.id == 'gobekli';
+  late int completed = c.saved;
+
+  Future<void> archive() async {
+    final n = await Navigator.push<int>(
+        context, MaterialPageRoute(builder: (_) => Timeline(widget.cases)));
+    if (mounted && n != null) {
+      if (n == widget.index) {
+        enter(-1);
+      } else {
+        widget.switchTo(n);
+      }
+    }
+  }
+
+  void advance() {
+    widget.switchTo(widget.index + 1);
+  }
+
   int stage = -1;
   bool solved = false, hint = false;
   String message = '';
@@ -79,13 +100,14 @@ class _ExpeditionState extends State<Expedition> {
         selected = null;
         notes = {};
       });
+  void recordWin() => setState(win);
   void win() {
     solved = true;
     hint = false;
     message = '';
     if (completed < stage + 1) {
       completed = stage + 1;
-      progress?.setInt(_saveKey, completed);
+      progress?.setInt(c.key, completed);
     }
   }
 
@@ -93,7 +115,7 @@ class _ExpeditionState extends State<Expedition> {
       padding: const EdgeInsets.symmetric(vertical: 10),
       child: Text(text,
           style: const TextStyle(
-              fontFamily: 'serif',
+              fontFamily: 'Cinzel',
               fontSize: 32,
               height: 1.1,
               color: Color(0xffffebcd))));
@@ -136,15 +158,19 @@ class _ExpeditionState extends State<Expedition> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     label('FIELD JOURNAL'),
-                    title('Göbekli Tepe'),
+                    title(c.title),
                     if (completed == 0)
                       copy('Solve a puzzle to collect your first field note.'),
                     for (int i = 0; i < completed; i++) ...[
-                      label(_names[i].toUpperCase()),
-                      copy(_clues[i])
+                      label(first
+                          ? _names[i].toUpperCase()
+                          : plan(c)[i].name.toUpperCase()),
+                      copy(first ? _clues[i] : discovery(c, plan(c)[i]))
                     ],
                     const Divider(),
-                    const SelectableText(_credits)
+                    const SelectableText(
+                        'Expedition illustrations are original AI-generated scenes, not historical records.\n\n' +
+                            _credits)
                   ]))));
   @override
   Widget build(BuildContext context) => PopScope(
@@ -154,9 +180,12 @@ class _ExpeditionState extends State<Expedition> {
       },
       child: Scaffold(
           appBar: AppBar(
-              backgroundColor: const Color(0xff151310),
+              backgroundColor: const Color(0xff101d1c),
               leading: stage < 0
-                  ? const Icon(Icons.visibility_outlined, color: gold)
+                  ? IconButton(
+                      tooltip: 'Expedition map',
+                      onPressed: routeMap,
+                      icon: const Icon(Icons.explore_outlined, color: gold))
                   : BackButton(onPressed: () => enter(-1)),
               title: label('VEILED HISTORY'),
               actions: [
@@ -167,85 +196,29 @@ class _ExpeditionState extends State<Expedition> {
                 IconButton(
                     tooltip: 'Case archive',
                     icon: const Icon(Icons.menu_book_outlined),
-                    onPressed: () => Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                            builder: (_) => Timeline(widget.cases))))
+                    onPressed: archive)
               ]),
-          body: SafeArea(
-              child: Align(
-                  alignment: Alignment.topCenter,
-                  child: ConstrainedBox(
-                      constraints: const BoxConstraints(maxWidth: 520),
-                      child: SingleChildScrollView(
-                          key: ValueKey('$stage-$solved'),
-                          padding: const EdgeInsets.fromLTRB(20, 12, 20, 32),
-                          child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.stretch,
-                              children: stage < 0
-                                  ? home()
-                                  : stage == 4
-                                      ? report()
-                                      : play())))))));
-  List<Widget> home() => [
-        ClipRRect(
-            borderRadius: BorderRadius.circular(16),
-            child: Stack(alignment: Alignment.bottomLeft, children: [
-              AspectRatio(
-                  aspectRatio: 1.28,
-                  child: Image.asset(_site, fit: BoxFit.cover)),
-              const Positioned.fill(
-                  child: DecoratedBox(
-                      decoration: BoxDecoration(
-                          gradient: LinearGradient(
-                              begin: Alignment.topCenter,
-                              end: Alignment.bottomCenter,
-                              colors: [
-                    Colors.transparent,
-                    Color(0xf00c0906)
-                  ])))),
-              Padding(
-                  padding: const EdgeInsets.all(16),
-                  child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        label('01   /   ANATOLIA     •     9600 BCE'),
-                        title('The buried pillars')
-                      ]))
-            ])),
-        const SizedBox(height: 22),
-        label('GÖBEKLİ TEPE    /    $completed OF 4'),
-        const SizedBox(height: 10),
-        LinearProgressIndicator(
-            value: completed / 4, color: gold, minHeight: 4),
-        const SizedBox(height: 18),
-        copy(
-            'Who buried the carved pillars? Examine a stone relief and the debris around it to test a story of deliberate concealment.'),
-        action(
-            completed == 4
-                ? 'Read the discovery'
-                : completed == 0
-                    ? 'Begin investigation'
-                    : 'Continue investigation',
-            () => enter(completed)),
-        const SizedBox(height: 14),
-        for (int i = 0; i < 4; i++)
-          ListTile(
-              contentPadding: EdgeInsets.zero,
-              enabled: i <= completed,
-              onTap: i <= completed ? () => enter(i) : null,
-              leading: Icon(
-                  i < completed
-                      ? Icons.check_circle_outline
-                      : i == completed
-                          ? Icons.play_circle_outline
-                          : Icons.lock_outline,
-                  color: i <= completed ? gold : Colors.grey),
-              title: Text(_names[i]),
-              trailing: Text(i < completed ? 'Replay' : '0${i + 1}')),
-        copy(
-            'A fictional field exercise based on real finds. Browse all 350 cases in the archive. Only this chapter is playable.')
-      ];
+          body: Stack(children: [
+            const Positioned.fill(
+                child: IgnorePointer(child: CustomPaint(painter: MapPaper()))),
+            SafeArea(
+                child: Align(
+                    alignment: Alignment.topCenter,
+                    child: ConstrainedBox(
+                        constraints: const BoxConstraints(maxWidth: 520),
+                        child: SingleChildScrollView(
+                            key: ValueKey('$stage-$solved'),
+                            padding: const EdgeInsets.fromLTRB(18, 8, 18, 38),
+                            child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: stage < 0
+                                    ? camp()
+                                    : stage == c.slots
+                                        ? (first ? report() : fileReport())
+                                        : first
+                                            ? play()
+                                            : casePlay())))))
+          ])));
   List<Widget> play() => [
         label('CHAPTER 01    /    PUZZLE ${stage + 1} OF 4'),
         title(_names[stage]),
@@ -461,6 +434,8 @@ class _ExpeditionState extends State<Expedition> {
         TextButton(
             onPressed: openNotes,
             child: const Text('Field notes & photo credits')),
-        action('Return to camp', () => enter(-1))
+        if (widget.cases.length > 1) action('Next case · Stonehenge', advance),
+        TextButton(
+            onPressed: () => enter(-1), child: const Text('Return to camp'))
       ];
 }

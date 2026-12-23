@@ -1,7 +1,7 @@
 name: veiled_history
 description: A chronological archive for the Veiled History puzzle campaign.
 publish_to: none
-version: 0.2.0+2
+version: 0.3.0+3
 environment:
   sdk: ">=3.5.0 <4.0.0"
 dependencies:
@@ -17,3 +17,9 @@ flutter:
     - assets/chapters.json
     - assets/site.jpg
     - assets/stone.jpg
+    - assets/scenes/
+    - assets/OFL.txt
+  fonts:
+    - family: Cinzel
+      fonts:
+        - asset: assets/Cinzel.ttf

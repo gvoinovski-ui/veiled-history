@@ -2,7 +2,10 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'dart:math' as math;
 part 'expedition.dart';
+part 'trail.dart';
+part 'games.dart';
 
 const gold = Color(0xffe7bc78);
 const eras = [
@@ -20,6 +23,87 @@ const kinds = ['All cases', 'Documented', 'Disputed', 'Legend', 'Debunked'];
 class Chapter {
   final String id, title, place, question, category;
   final int year, slots;
+  final String note, focus;
+  final List<String> words;
+  int get seed => id.codeUnits.fold(1, (v, i) => (v * 31 + i) % 1000003);
+  String get key => '$id.completed';
+  int get saved => (progress?.getInt(key) ?? 0).clamp(0, slots);
+  String get scene {
+    if (id == 'gobekli') return _site;
+    int n = year < 1900 ? 4 : 8;
+    if (year < 500 &&
+        ['Rome', 'Greece', 'Athens', 'Sparta', 'Macedonia', 'Antioch']
+            .contains(place)) n = 2;
+    if (year >= 500 &&
+        year < 1550 &&
+        [
+          'England',
+          'France',
+          'Scotland',
+          'Portugal',
+          'Constantinople',
+          'Venice',
+          'Canterbury',
+          'Tyre',
+          'Italy',
+          'Rome',
+          'Normandy',
+          'Aachen',
+          'Sicily'
+        ].contains(place)) n = 3;
+    if (year >= 1750 &&
+        year < 1950 &&
+        [
+          'England',
+          'Britain',
+          'London',
+          'United Kingdom',
+          'Scotland',
+          'France',
+          'Paris',
+          'Germany',
+          'Chicago',
+          'New York',
+          'Austria',
+          'Russia'
+        ].contains(place)) n = 6;
+    if (id == 'stonehenge') n = 0;
+    if ([
+      'titanic',
+      'celeste',
+      'franklin',
+      'columbus',
+      'white',
+      'tea',
+      'rainbow',
+      'azorian',
+      'zheng',
+      'troy',
+      'maine',
+      'piri',
+      'bermuda',
+      'thera',
+      'atlantis',
+      'roanoke'
+    ].contains(id)) n = 5;
+    if ([
+      'roswell',
+      'area51',
+      'u2',
+      'flight19',
+      'mh370',
+      'dag',
+      'highjump',
+      'twa',
+      'phoenix',
+      'lockerbie'
+    ].contains(id)) n = 7;
+    if (['egypt', 'tut', 'curse', 'harem'].contains(id) || place == 'Egypt')
+      n = 1;
+    if (['caesar', 'nero', 'nicaea'].contains(id)) n = 2;
+    return 'assets/scenes/$n.jpg';
+  }
+
   Chapter(Map<String, dynamic> m)
       : id = m['id'],
         title = m['title'],
@@ -27,7 +111,10 @@ class Chapter {
         question = m['question'],
         category = m['category'],
         year = m['year'],
-        slots = m['puzzleSlots'];
+        slots = m['puzzleSlots'],
+        note = m['note'] ?? '',
+        focus = m['focus'] ?? '',
+        words = List<String>.from(m['words'] ?? []);
   String get date => year < 0 ? 'c. ${-year} BCE' : '$year CE';
   String get era => eras[
       1 + [500, 1500, 1800, 1900, 1946, 2000].where((v) => year >= v).length];
@@ -56,10 +143,20 @@ class Archive extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Veiled History',
       theme: ThemeData.dark().copyWith(
-          scaffoldBackgroundColor: const Color(0xff151310),
+          scaffoldBackgroundColor: const Color(0xff101d1c),
+          appBarTheme: const AppBarTheme(
+              backgroundColor: Color(0xff101d1c), foregroundColor: gold),
+          outlinedButtonTheme: OutlinedButtonThemeData(
+              style: OutlinedButton.styleFrom(
+                  foregroundColor: gold,
+                  minimumSize: const Size(48, 48),
+                  shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(8)))),
+          textButtonTheme: TextButtonThemeData(
+              style: TextButton.styleFrom(foregroundColor: gold)),
           colorScheme: ColorScheme.fromSeed(
               seedColor: gold, brightness: Brightness.dark)),
-      home: Expedition(cases));
+      home: Trail(cases));
 }
 
 class Timeline extends StatefulWidget {
@@ -93,48 +190,33 @@ class _TimelineState extends State<Timeline> {
           ],
           onChanged: (s) => setState(() => update(s!)));
   void open(Chapter c, int index) {
-    if (c.id == 'gobekli') {
-      Navigator.pop(context);
-      return;
-    }
     showModalBottomSheet(
         context: context,
-        isScrollControlled: true,
         useSafeArea: true,
-        showDragHandle: true,
+        isScrollControlled: true,
         builder: (ctx) => SafeArea(
             child: SingleChildScrollView(
-                padding: const EdgeInsets.fromLTRB(24, 0, 24, 32),
+                padding: const EdgeInsets.all(24),
                 child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Text('CHAPTER $index   /   ${c.era.toUpperCase()}',
-                          style:
-                              const TextStyle(color: gold, letterSpacing: 1.5)),
+                      Text(
+                          'CASE $index     /     ${c.place}     •     ${c.date}',
+                          style: const TextStyle(color: gold)),
                       const SizedBox(height: 14),
                       Text(c.title,
                           style: const TextStyle(
-                              fontFamily: 'serif', fontSize: 31)),
-                      Text('${c.date}  ·  ${c.place}'),
-                      const Divider(height: 36),
-                      Text(c.question,
-                          style: const TextStyle(fontSize: 19, height: 1.5)),
-                      const SizedBox(height: 24),
-                      Text('${c.slots} puzzles planned',
-                          style: const TextStyle(color: gold)),
+                              fontFamily: 'Cinzel', fontSize: 24)),
                       const SizedBox(height: 12),
-                      Text({
-                        'Documented':
-                            'Records support the central event. Individual motives may still be disputed.',
-                        'Legend':
-                            'A popular story grew around this event. Its central claim lacks reliable support.',
-                        'Disputed':
-                            'Evidence leaves part of this story unresolved. The proposed conspiracy is unproven.',
-                        'Debunked':
-                            'Evidence contradicts the central claim. This case explores how it spread.'
-                      }[c.category]!),
+                      Text(c.question),
                       const SizedBox(height: 16),
-                      OutlinedButton(
+                      FilledButton(
+                          onPressed: () {
+                            Navigator.pop(ctx);
+                            Navigator.pop(context, index - 1);
+                          },
+                          child: Text('Open case   ·   ${c.saved}/${c.slots}')),
+                      TextButton(
                           onPressed: () => Navigator.pop(ctx),
                           child: const Text('Back to timeline'))
                     ]))));
@@ -226,9 +308,9 @@ class _TimelineState extends State<Timeline> {
                                         style: const TextStyle(
                                             fontFamily: 'serif', fontSize: 20)),
                                     subtitle: Text(
-                                        '${c.date} · ${c.place}\n${c.category}'),
-                                    trailing: Icon(c.id == "gobekli"
-                                        ? Icons.play_circle_outline
+                                        '${c.date} · ${c.place}\n${c.saved} / ${c.slots} solved'),
+                                    trailing: Icon(c.saved == c.slots
+                                        ? Icons.check_circle_outline
                                         : Icons.chevron_right),
                                     onTap: () => open(c, n + 1));
                               })
