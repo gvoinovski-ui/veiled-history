@@ -169,7 +169,7 @@ class _GameState extends State<Game> {
       OutlinedButton(
           key: id == null ? null : ValueKey(id),
           style: OutlinedButton.styleFrom(
-              backgroundColor: on ? gold : const Color(0xff1c302c),
+              backgroundColor: on ? gold : const Color(0xff3b2a18),
               foregroundColor: on ? Colors.black : const Color(0xffffe0ab),
               padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 10),
               side: BorderSide(color: on ? gold : const Color(0xff86724e))),

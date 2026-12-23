@@ -6,8 +6,9 @@ import 'dart:math' as math;
 part 'expedition.dart';
 part 'trail.dart';
 part 'games.dart';
+part 'chamber.dart';
 
-const gold = Color(0xffe7bc78);
+const gold = Color(0xffe0a94a);
 const eras = [
   'All eras',
   'Antiquity',
@@ -143,15 +144,21 @@ class Archive extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Veiled History',
       theme: ThemeData.dark().copyWith(
-          scaffoldBackgroundColor: const Color(0xff101d1c),
+          scaffoldBackgroundColor: const Color(0xff1a120b),
           appBarTheme: const AppBarTheme(
-              backgroundColor: Color(0xff101d1c), foregroundColor: gold),
+              backgroundColor: Color(0xff1a120b), foregroundColor: gold),
           outlinedButtonTheme: OutlinedButtonThemeData(
               style: OutlinedButton.styleFrom(
                   foregroundColor: gold,
                   minimumSize: const Size(48, 48),
-                  shape: RoundedRectangleBorder(
+                  shape: BeveledRectangleBorder(
                       borderRadius: BorderRadius.circular(8)))),
+          filledButtonTheme: FilledButtonThemeData(
+              style: FilledButton.styleFrom(
+                  shape: BeveledRectangleBorder(
+                      borderRadius: BorderRadius.circular(10)),
+                  textStyle: const TextStyle(
+                      fontFamily: 'Cinzel', fontWeight: FontWeight.w700))),
           textButtonTheme: TextButtonThemeData(
               style: TextButton.styleFrom(foregroundColor: gold)),
           colorScheme: ColorScheme.fromSeed(

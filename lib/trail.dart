@@ -162,7 +162,7 @@ extension Camp on _ExpeditionState {
                       right: 14,
                       child: DecoratedBox(
                           decoration: BoxDecoration(
-                              shape: BoxShape.circle, color: Color(0xb811211e)),
+                              shape: BoxShape.circle, color: Color(0xb824180e)),
                           child: CustomPaint(
                               size: Size.square(54), painter: Rose()))),
                   Padding(
@@ -234,6 +234,8 @@ extension Camp on _ExpeditionState {
               title: Text(first ? _names[i] : plan(c)[i].name),
               trailing: Text(i < completed ? 'Replay' : '0${i + 1}')),
         const Divider(),
+        action('Enter the puzzle chamber', () => Navigator.push(context,
+            MaterialPageRoute(builder: (_) => const Chamber()))),
         TextButton.icon(
             onPressed: archive,
             icon: const Icon(Icons.map_outlined),
@@ -298,7 +300,7 @@ extension EraMap on _ExpeditionState {
         useSafeArea: true,
         isScrollControlled: true,
         showDragHandle: true,
-        backgroundColor: const Color(0xff132522),
+        backgroundColor: const Color(0xff24180e),
         builder: (ctx) => SafeArea(
             child: SingleChildScrollView(
                 padding: const EdgeInsets.fromLTRB(18, 0, 18, 26),
@@ -327,7 +329,7 @@ extension EraMap on _ExpeditionState {
           child: Stack(alignment: Alignment.center, children: [
             const VerticalDivider(color: gold),
             ColoredBox(
-                color: const Color(0xff132522),
+                color: const Color(0xff24180e),
                 child: Icon(
                     open.isEmpty
                         ? Icons.verified
@@ -338,7 +340,7 @@ extension EraMap on _ExpeditionState {
           ])),
       Expanded(
           child: Card(
-              color: const Color(0xff243630),
+              color: const Color(0xff3a2716),
               clipBehavior: Clip.antiAlias,
               child: ListTile(
                   onTap: visit,

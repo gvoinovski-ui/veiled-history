@@ -180,7 +180,7 @@ class _ExpeditionState extends State<Expedition> {
       },
       child: Scaffold(
           appBar: AppBar(
-              backgroundColor: const Color(0xff101d1c),
+              backgroundColor: const Color(0xff1a120b),
               leading: stage < 0
                   ? IconButton(
                       tooltip: 'Expedition map',
